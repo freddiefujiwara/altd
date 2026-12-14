@@ -15,3 +15,4 @@ const indexOutput = indexSource
 
 await writeFile(join(distDir, 'index.js'), indexOutput);
 await copyFile(join(projectRoot, 'src', 'altd.js'), join(distDir, 'altd.js'));
+await copyFile(join(projectRoot, 'src', 'requestPath.js'), join(distDir, 'requestPath.js'));
